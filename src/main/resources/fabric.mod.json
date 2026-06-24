@@ -1,0 +1,26 @@
+{
+    "schemaVersion": 1,
+    "id": "watergate",
+    "version": "${version}",
+    "name": "Watergate",
+    "description": "A transparent, passable block that stops fluid flow.",
+    "authors": [],
+    "contact": {},
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.example.watergate.WatergateMod"
+        ],
+        "client": [
+            "com.example.watergate.WatergateModClient"
+        ]
+    },
+    "mixins": [],
+    "depends": {
+        "fabricloader": ">=0.16.9",
+        "fabric-api": "*",
+        "minecraft": "~1.21.1",
+        "java": ">=21"
+    }
+}
